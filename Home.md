@@ -8,7 +8,7 @@ Adapun tujuan dari penulisan makalah ini adalah untuk memenuhi tugas Ibu Khusnul
 
 Saya mengucapkan terimakasih kepada Ibu Khusnul Khotimah, S.Kom., M.T.I. selaku dosen mata kuliah ICT on Language Teaching yang telah  memberikan tugas ini sehingga dapat menambah pengetahuan dan wawasan sesuai dengan bidang studi yang saya tekuni.
 
-### ## # Saya menyadari makalah yang saya tulis ini masih jauh dari kata sempurna. Oleh karena itu, kritik dan saran yang membangun akan saya nantikan demi kesempurnaan makalah ini.
+Saya menyadari makalah yang saya tulis ini masih jauh dari kata sempurna. Oleh karena itu, kritik dan saran yang membangun akan saya nantikan demi kesempurnaan makalah ini.
 
 Kotabumi, 31 Juli 2021
 
@@ -52,13 +52,18 @@ Bibliography	10
 
 
  
-NARRATIVE TEXT
+
+
+
+
+**NARRATIVE TEXT**
 
 Pengertian Narrative Text
 
 Narrative text adalah salah satu pelajaran paling sering muncul dalam dunia pendidikan bahasa Inggris di Indonesia. Oleh karena itu kita setidaknya mampu memahami contoh narrative text dengan sangat baik agar nanti ketika kita membaca cerita bahasa Inggris, kita langsung mampu mencerna cerita tersebut.
 Meski "storytelling" adalah salah satu komponen spoken English yang sekaligus meramaikan pelajaran ini, narrative text nyatanya lebih dominan diajarkan dalam bentuk tulisan, memahami generic structure sebuah cerita, ataupun menganalisa karakter, latar, ataupun alur cerita narrative.
 Perlu diketahui bahwa narrative text, dalam mata kuliah writing and composition biasanya disebut narration, adalah salah satu jenis teks dalam sebuah bahasa sastra. Biasanya, narrative text (teks naratif) berisi tentang cerita--baik cerita fiksi, cerita non-fiksi, dongeng, cerita rakyat, cerita binatang / fabel dll. 
+[https://www.youtube.com/watch?v=bq9z307KcP4](https://www.youtube.com/watch?v=bq9z307KcP4)
 
 
 Contoh Narative text
@@ -93,7 +98,8 @@ The gatekeeper was horrified. "How can that be?" he cried in astonishment. "Chol
 
 
 
-RECOUNT TEXT
+
+**RECOUNT TEXT**
 
 Pengertian Recount Text
 
@@ -110,6 +116,8 @@ Orientation tells who was involved, what happened, where the events took place, 
 
 Events tell what happened and in what sequence. ("Event" menceritakan apa yang terjadi (lagi) dan menceritakan urutan ceritanya).
 Reorientation consists of optional-closure of events/ending. ("Reorientation" berisi penutup cerita / akhir cerita)
+[https://www.youtube.com/watch?v=gH6ZxIf8PhA](https://www.youtube.com/watch?v=gH6ZxIf8PhA)
+
 
 Contoh Recount Text (1) tentang Masa SMP
 
@@ -171,7 +179,8 @@ A plain day, or I thought it was before, turned out to be one of the greatest mo
 
 
 
-DESCRIPTIVE TEXT
+
+**DESCRIPTIVE TEXT**
 
 Pengertian Descriptive Text
 
@@ -197,6 +206,7 @@ Description : berisi tentang penjelasan / penggambaran tentang sesuatu, baik mak
 
 Ketika kita menulis descriptive text, hal yang wajib kita ketahui adalah cara kita menyampaikan deskripsi tulisan kita tersebut. Oleh karena itu pemahaman tentang adjective (kata sifat bahasa Inggris) wajib kita kuasai.
 Selain adjective, beberapa struktur bahasa Inggris yang berfungsi sebagai adjective pun harus kita pahami agar penulisan descriptive text kita terlihat tidak kaku.
+[https://www.youtube.com/watch?v=7BO_6bCLRKQ](https://www.youtube.com/watch?v=7BO_6bCLRKQ)
 
 Contoh Descriptive Text
 
